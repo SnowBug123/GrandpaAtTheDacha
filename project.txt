@@ -1,0 +1,28 @@
+Проект "Дед на даче"
+
+Авторы: 
+Кирилл - ответственный за кодинг и механики
+Владимир - ответственный за сборку проекта в юнити и поиск ассетов
+Олеся - координатор
+
+Жанр: шутер от третьего лица
+Персонаж: дед, возраст 71
+Стиль: lowpoly сюрреализм
+Сюжет: Ты обычный  дедушка  на своей даче живёшь не тужишь, и тут вокруг деревни появляются адские порталы, оттуда появляются демоны, монстры. Но ДЕД был ветераном второй мировой, и у него в подвале оказался целый арсенал оружия с разных стран и эпох.
+
+Референсы и префабы:
+монстры: 1.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-3d-model-05-game-ready-pixeliusvita-336904
+2.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-3d-model-04-game-ready-pixeliusvita-334320
+3.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-08-game-ready-rigged-animations-pixeliusvita-350484
+4.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-09-game-ready-rigged-animations-pixeliusvita-350496
+5юhttps://assetstore.unity.com/packages/3d/characters/creatures/free-fantasy-monster-01-rework-game-ready-rig-animation-pixelius-322588
+6.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-07-game-ready-rigged-animations-pixeliusvita-346218
+7.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-3d-model-06-game-ready-pixeliusvita-339054
+8.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-3d-model-02-game-ready-pixeliusvita-329877
+9.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-3d-model-02-game-ready-pixeliusvita-329877
+10.https://assetstore.unity.com/packages/3d/characters/creatures/fantasy-monster-3d-model-03-game-ready-pixeliusvita-333404
+патроны аптечки  и немного оружия:https://assetstore.unity.com/packages/3d/props/shooter-essentials-polypack-starter-low-poly-assets-334174
+оружия: 1.https://assetstore.unity.com/packages/3d/props/guns/low-poly-weapons-vol-1-151980
+2.https://assetstore.unity.com/packages/3d/props/guns/low-poly-shotgun-weapon-pack-1-283665
+мaшины:https://assetstore.unity.com/packages/3d/vehicles/mobile-optimize-free-low-poly-cars-327313
+анимации:https://assetstore.unity.com/packages/tools/animation/motionlabs-animation-workbench-lite-edit-pose-preview-animations-383990
