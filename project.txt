@@ -29,3 +29,4 @@
 деревня:1.https://assetstore.unity.com/packages/3d/environments/fantasy/woodland-free-low-poly-modular-village-forest-kit-424362
 2.https://assetstore.unity.com/packages/3d/environments/fantasy/stylized-worlds-free-sampler-meadow-village-424090
 3.https://assetstore.unity.com/packages/tools/modeling/easy-house-lite-430236
+ад:https://assetstore.unity.com/packages/3d/environments/fantasy/inferno-world-free-low-poly-3d-models-328402s
