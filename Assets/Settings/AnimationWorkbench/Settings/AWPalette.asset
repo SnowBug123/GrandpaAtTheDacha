@@ -1,0 +1,501 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -868889098, guid: d2068dffa03fc114e899b3f6711badb0, type: 3}
+  m_Name: AWPalette
+  m_EditorClassIdentifier: AnimationWorkbench.Editor.dll::AnimationWorkbench.Editor.AWPalette
+  _showGroupColors: 1
+  _rulesetVersion: 0
+  rulesets:
+  - name: Favorites
+    enabled: 1
+    hasCustomName: 1
+    isDefault: 1
+    tagKey: Star Tag
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    groups:
+    - op: 0
+      conditions:
+      - field: 6
+        op: 0
+        value: true
+        joinOp: 0
+    groupLinks: 
+  - name: In Animator Controller
+    enabled: 1
+    hasCustomName: 1
+    isDefault: 1
+    tagKey: 
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    groups:
+    - op: 0
+      conditions:
+      - field: 1
+        op: 2
+        value: 0
+        joinOp: 0
+    groupLinks: 
+  - name: Plays in a Scene
+    enabled: 1
+    hasCustomName: 1
+    isDefault: 1
+    tagKey: 
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    groups:
+    - op: 0
+      conditions:
+      - field: 15
+        op: 2
+        value: 0
+        joinOp: 0
+    groupLinks: 
+  - name: Humanoid
+    enabled: 1
+    hasCustomName: 1
+    isDefault: 1
+    tagKey: 
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    groups:
+    - op: 0
+      conditions:
+      - field: 5
+        op: 0
+        value: true
+        joinOp: 0
+    groupLinks: 
+  - name: Looping
+    enabled: 1
+    hasCustomName: 1
+    isDefault: 1
+    tagKey: 
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    groups:
+    - op: 0
+      conditions:
+      - field: 4
+        op: 0
+        value: true
+        joinOp: 0
+    groupLinks: 
+  - name: Idle
+    enabled: 1
+    hasCustomName: 1
+    isDefault: 1
+    tagKey: 
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    groups:
+    - op: 0
+      conditions:
+      - field: 0
+        op: 7
+        value: Idle
+        joinOp: 0
+      - field: 4
+        op: 0
+        value: true
+        joinOp: 0
+    groupLinks: 
+  - name: Inside FBX
+    enabled: 1
+    hasCustomName: 1
+    isDefault: 1
+    tagKey: 
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    groups:
+    - op: 0
+      conditions:
+      - field: 14
+        op: 0
+        value: true
+        joinOp: 0
+    groupLinks: 
+  - name: Root Motion
+    enabled: 1
+    hasCustomName: 1
+    isDefault: 1
+    tagKey: 
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 1}
+    groups:
+    - op: 0
+      conditions:
+      - field: 11
+        op: 0
+        value: true
+        joinOp: 0
+    groupLinks: 
+  activeFontStyleKey: Default
+  fontsDefaults:
+  - key: Default
+    font: {fileID: 0}
+    fontSize: 12
+    fontStyle: 0
+  - key: Small
+    font: {fileID: 0}
+    fontSize: 10
+    fontStyle: 0
+  - key: Large
+    font: {fileID: 0}
+    fontSize: 18
+    fontStyle: 0
+  - key: ExtraLarge
+    font: {fileID: 0}
+    fontSize: 22
+    fontStyle: 0
+  - key: DefaultBold
+    font: {fileID: 0}
+    fontSize: 12
+    fontStyle: 1
+  - key: SmallBold
+    font: {fileID: 0}
+    fontSize: 10
+    fontStyle: 1
+  - key: LargeBold
+    font: {fileID: 0}
+    fontSize: 18
+    fontStyle: 1
+  - key: Header
+    font: {fileID: 0}
+    fontSize: 14
+    fontStyle: 1
+  - key: Subheader
+    font: {fileID: 0}
+    fontSize: 12
+    fontStyle: 1
+  - key: Tiny
+    font: {fileID: 0}
+    fontSize: 9
+    fontStyle: 0
+  fontsUser: []
+  keyframeShape: 3
+  keyframesDefaults:
+  - key: KeyPlayheadFill
+    color: {r: 1, g: 0.55, b: 0.2, a: 1}
+    isLocked: 1
+  - key: KeyPlayheadBorder
+    color: {r: 0.9, g: 0.4, b: 0.05, a: 1}
+    isLocked: 1
+  - key: KeySelectedFill
+    color: {r: 0, g: 0, b: 0, a: 1}
+    isLocked: 1
+  - key: KeySelectedBorder
+    color: {r: 0.1, g: 0.6, b: 0.75, a: 1}
+    isLocked: 1
+  - key: KeyDefaultFill
+    color: {r: 0.85, g: 0.85, b: 0.85, a: 1}
+    isLocked: 1
+  - key: KeyDefaultBorder
+    color: {r: 0.1, g: 0.1, b: 0.1, a: 1}
+    isLocked: 1
+  - key: KeyLockedFill
+    color: {r: 0.45, g: 0.45, b: 0.45, a: 0.9}
+    isLocked: 1
+  - key: KeyLockedBorder
+    color: {r: 0.25, g: 0.25, b: 0.25, a: 1}
+    isLocked: 1
+  - key: KeyPendingFill
+    color: {r: 0.25, g: 0.85, b: 0.35, a: 1}
+    isLocked: 1
+  - key: KeyPendingBorder
+    color: {r: 0.1, g: 0.55, b: 0.2, a: 1}
+    isLocked: 1
+  - key: KeyPendingOverlapFill
+    color: {r: 1, g: 0.9, b: 0.25, a: 1}
+    isLocked: 1
+  - key: KeyPendingOverlapBorder
+    color: {r: 0.85, g: 0.7, b: 0.15, a: 1}
+    isLocked: 1
+  - key: EventDefaultBorder
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  - key: EventDefaultFill
+    color: {r: 0, g: 0, b: 0, a: 1}
+    isLocked: 1
+  - key: EventSelectedBorder
+    color: {r: 0, g: 0.5, b: 0.76, a: 1}
+    isLocked: 1
+  - key: EventSelectedFill
+    color: {r: 0, g: 0, b: 0, a: 1}
+    isLocked: 1
+  - key: SelectionBoxFill
+    color: {r: 0.2, g: 0.5, b: 1, a: 0.1}
+    isLocked: 1
+  - key: SelectionBoxBorder
+    color: {r: 0.2, g: 0.5, b: 1, a: 0.9}
+    isLocked: 1
+  - key: TimelineScrubber
+    color: {r: 1, g: 0.55, b: 0.2, a: 1}
+    isLocked: 1
+  - key: TrailPastNear
+    color: {r: 1, g: 0.6, b: 0.22, a: 0.95}
+    isLocked: 1
+  - key: TrailPastFar
+    color: {r: 0.78, g: 0.1, b: 0.1, a: 0.5}
+    isLocked: 1
+  - key: TrailFutureNear
+    color: {r: 0.4, g: 0.95, b: 0.55, a: 0.95}
+    isLocked: 1
+  - key: TrailFutureFar
+    color: {r: 0.28, g: 0.58, b: 0.48, a: 0.4}
+    isLocked: 1
+  charactersDefaults:
+  - key: Player
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  - key: Enemy
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  - key: NPC
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  - key: Ally
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  - key: Pet
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  - key: Boss
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  - key: Neutral
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  - key: Civilian
+    color: {r: 1, g: 1, b: 1, a: 1}
+    isLocked: 1
+  muscleGroupsDefaults:
+  - key: MuscleGroupBody
+    color: {r: 0.3, g: 0.5, b: 0.7, a: 0.12}
+    isLocked: 1
+  - key: MuscleGroupHead
+    color: {r: 0.7, g: 0.4, b: 0.5, a: 0.12}
+    isLocked: 1
+  - key: MuscleGroupLeftArm
+    color: {r: 0.5, g: 0.7, b: 0.4, a: 0.12}
+    isLocked: 1
+  - key: MuscleGroupRightArm
+    color: {r: 0.4, g: 0.7, b: 0.6, a: 0.12}
+    isLocked: 1
+  - key: MuscleGroupLeftHand
+    color: {r: 0.6, g: 0.5, b: 0.7, a: 0.12}
+    isLocked: 1
+  - key: MuscleGroupRightHand
+    color: {r: 0.7, g: 0.5, b: 0.6, a: 0.12}
+    isLocked: 1
+  - key: MuscleGroupLeftLeg
+    color: {r: 0.7, g: 0.6, b: 0.4, a: 0.12}
+    isLocked: 1
+  - key: MuscleGroupRightLeg
+    color: {r: 0.6, g: 0.7, b: 0.5, a: 0.12}
+    isLocked: 1
+  bonesDefaults:
+  - key: BoneSelected
+    color: {r: 0.2, g: 0.6, b: 1, a: 1}
+    isLocked: 1
+  - key: BoneParent
+    color: {r: 0.5, g: 0.7, b: 1, a: 1}
+    isLocked: 1
+  - key: BoneChild
+    color: {r: 0.2, g: 0.9, b: 1, a: 1}
+    isLocked: 1
+  - key: BoneNormal
+    color: {r: 0.6, g: 0.6, b: 0.6, a: 0.35}
+    isLocked: 1
+  - key: BoneHover
+    color: {r: 1, g: 0.8, b: 0.2, a: 1}
+    isLocked: 1
+  - key: BoneMeshInfluence
+    color: {r: 0.2, g: 0.6, b: 1, a: 0.25}
+    isLocked: 1
+  - key: BonePending
+    color: {r: 0.35, g: 0.9, b: 0.5, a: 1}
+    isLocked: 1
+  keyframes: []
+  bones: []
+  muscleGroups: []
+  unityIconsDefaults:
+  - key: 1_Heart Tag
+    iconNameOrGuid: 9641f472a371f2f42a6cb20a6d39f92d
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: 2_Star Tag
+    iconNameOrGuid: 13b7bae0c96ad1945bbf62b90585fc63
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: 3_Folder Tag
+    iconNameOrGuid: 808be204f5ad9294e90304d4ea9f04e1
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: 4_Ok Tag
+    iconNameOrGuid: 601aa7fb50711f245a6d1a5e959e46b6
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: 5_Excl Tag
+    iconNameOrGuid: 50cb46000d74ac948a19f6e44115bd28
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: 6_Foot Tag
+    iconNameOrGuid: 59d96ff68e015534486599e073305102
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: 7_Walk Tag
+    iconNameOrGuid: 96762ac16c26bb941910ac865a3fe234
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: 8_Swords Tag
+    iconNameOrGuid: d0cee1a69faa8644abc538cdaab7fae3
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: Alert Tag
+    iconNameOrGuid: 40ec868b78a246d699a5d59e1d69fb6c
+    isLocked: 1
+    color: {r: 1, g: 0.7, b: 0.3, a: 1}
+  - key: Audio Tag
+    iconNameOrGuid: 7a4c169a02c74f4bbe4643c0b70927fa
+    isLocked: 1
+    color: {r: 0.85, g: 0.6, b: 0.95, a: 1}
+  - key: Bolt Tag
+    iconNameOrGuid: baafcd1d8d5a47c0a7b4185b9aa539b3
+    isLocked: 1
+    color: {r: 1, g: 0.9, b: 0.35, a: 1}
+  - key: Burst Tag
+    iconNameOrGuid: 28defd2e247444f59dbefc9bf3a44ad6
+    isLocked: 1
+    color: {r: 1, g: 0.6, b: 0.25, a: 1}
+  - key: Camera Tag
+    iconNameOrGuid: cf335be0727f448b810b91807f2d8a6b
+    isLocked: 1
+    color: {r: 0.9, g: 0.8, b: 0.5, a: 1}
+  - key: Chat Tag
+    iconNameOrGuid: 8d44695bfd10438da9888ad9c0f8a1d1
+    isLocked: 1
+    color: {r: 0.6, g: 0.9, b: 0.7, a: 1}
+  - key: Check Tag
+    iconNameOrGuid: 2d73429d65b84f379ad498427db98aeb
+    isLocked: 1
+    color: {r: 0.5, g: 0.9, b: 0.5, a: 1}
+  - key: Clock Tag
+    iconNameOrGuid: 11052eb193464b6eb895cf9916ac4632
+    isLocked: 1
+    color: {r: 0.9, g: 0.8, b: 0.55, a: 1}
+  - key: Cross Tag
+    iconNameOrGuid: 00d7cafc88714778bc5c230d6f1527f2
+    isLocked: 1
+    color: {r: 1, g: 0.5, b: 0.45, a: 1}
+  - key: Dash Tag
+    iconNameOrGuid: b2205a88f45b40ff8f37f189ad417b9d
+    isLocked: 1
+    color: {r: 0.4, g: 0.85, b: 0.9, a: 1}
+  - key: Down Tag
+    iconNameOrGuid: bb088267d16944e89c975c9ef178a551
+    isLocked: 1
+    color: {r: 0.95, g: 0.55, b: 0.5, a: 1}
+  - key: Excl Tag
+    iconNameOrGuid: 83dee9327bf943bea7d9d5de988e98bd
+    isLocked: 1
+    color: {r: 0.96, g: 0.58, b: 0.14, a: 1}
+  - key: Flag Tag
+    iconNameOrGuid: be980ed3f11646f6b6d138cfc00204b8
+    isLocked: 1
+    color: {r: 0.45, g: 0.85, b: 0.75, a: 1}
+  - key: Folder Tag
+    iconNameOrGuid: 3d31484f1f464458942c9a3f7097b745
+    isLocked: 1
+    color: {r: 0.29, g: 0.53, b: 0.64, a: 1}
+  - key: Foot Tag
+    iconNameOrGuid: b96bed3f277d437a96b4ee9443cac4d7
+    isLocked: 1
+    color: {r: 0.37, g: 0.66, b: 0.31, a: 1}
+  - key: Heart Tag
+    iconNameOrGuid: a474a98d9fc54ebd97a4d77af116ca78
+    isLocked: 1
+    color: {r: 1, g: 0.5, b: 0.6, a: 1}
+  - key: Idle Tag
+    iconNameOrGuid: 4dfbd759b39a4995840995b123741c0e
+    isLocked: 1
+    color: {r: 0.7, g: 0.85, b: 0.6, a: 1}
+  - key: Link Tag
+    iconNameOrGuid: 662c63c4d11243e6b69dae3d4cce841a
+    isLocked: 1
+    color: {r: 0.55, g: 0.85, b: 0.45, a: 1}
+  - key: LiveSync
+    iconNameOrGuid: a17c0fd262d9c5c478a040b05b1887a1
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: Lock Tag
+    iconNameOrGuid: fd0fcfa181ae4e658f84f274bcfe12c0
+    isLocked: 1
+    color: {r: 0.8, g: 0.55, b: 0.45, a: 1}
+  - key: Loop Tag
+    iconNameOrGuid: 0188029f1f317db47bfbb995e17c07d1
+    isLocked: 1
+    color: {r: 0.45, g: 0.75, b: 1, a: 1}
+  - key: Moon Tag
+    iconNameOrGuid: d786c2aa747f445a8f717008512ea6b0
+    isLocked: 1
+    color: {r: 0.75, g: 0.7, b: 1, a: 1}
+  - key: Move Tag
+    iconNameOrGuid: a1d10846a82f4349891a753078088f11
+    isLocked: 1
+    color: {r: 0.95, g: 0.6, b: 0.35, a: 1}
+  - key: Ok Tag
+    iconNameOrGuid: add8a46b71d74932b7dffb40c798a64e
+    isLocked: 1
+    color: {r: 0.34, g: 0.67, b: 0.29, a: 1}
+  - key: Paw Tag
+    iconNameOrGuid: ba2fd98ade5e4294a02f5705c829d691
+    isLocked: 1
+    color: {r: 0.9, g: 0.7, b: 0.5, a: 1}
+  - key: Question Tag
+    iconNameOrGuid: 2843dbea5a9b44719ebabbb47de8c12c
+    isLocked: 1
+    color: {r: 0.6, g: 0.8, b: 1, a: 1}
+  - key: Shield Tag
+    iconNameOrGuid: 57ce9a21f03846e7bc2f138daf00a614
+    isLocked: 1
+    color: {r: 0.5, g: 0.7, b: 1, a: 1}
+  - key: Skull Tag
+    iconNameOrGuid: 9fa4d96beb774332bf009ce5b81bb2bd
+    isLocked: 1
+    color: {r: 0.85, g: 0.85, b: 0.85, a: 1}
+  - key: Sparkle Tag
+    iconNameOrGuid: e6dcf4c077d74d2684ee55c218007e5b
+    isLocked: 1
+    color: {r: 0.8, g: 0.6, b: 1, a: 1}
+  - key: Star Tag
+    iconNameOrGuid: cccb7bc215e548769e9a64e3756b6ea9
+    isLocked: 1
+    color: {r: 0.97, g: 0.7, b: 0.15, a: 1}
+  - key: Sword Tag
+    iconNameOrGuid: be255cf89bca48a8950ed7cdc73fb353
+    isLocked: 1
+    color: {r: 0.95, g: 0.45, b: 0.4, a: 1}
+  - key: Swords Tag
+    iconNameOrGuid: 68850d96269945c49cb73f15f670bdb6
+    isLocked: 1
+    color: {r: 0.93, g: 0.36, b: 0.17, a: 1}
+  - key: Tag
+    iconNameOrGuid: 294d02d566aa1ea4c83cb956b59f0abc
+    isLocked: 1
+    color: {r: 1, g: 1, b: 1, a: 1}
+  - key: Target Tag
+    iconNameOrGuid: 2145ac5558a94c4fb0f143b5d86d2253
+    isLocked: 1
+    color: {r: 1, g: 0.45, b: 0.45, a: 1}
+  - key: Up Tag
+    iconNameOrGuid: 6da39d8876f54ca5b38c52186f930534
+    isLocked: 1
+    color: {r: 0.55, g: 0.9, b: 0.55, a: 1}
+  - key: Walk Tag
+    iconNameOrGuid: 3a2ed94665ee4d64b7dc9cf88d62664d
+    isLocked: 1
+    color: {r: 0.21, g: 0.55, b: 0.75, a: 1}
+  unityIconsDefaultsVersion: 3
+  unityIconsUser: []

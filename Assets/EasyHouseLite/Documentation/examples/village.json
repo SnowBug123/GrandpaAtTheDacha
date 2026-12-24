@@ -1,0 +1,10 @@
+[
+  { "name": "Baker", "width": 9, "depth": 7, "floors": 1, "roof": "Gable", "style": "Cottage", "x": -30, "z": 12, "rotation": 0 },
+  { "name": "Smith", "width": 11, "depth": 8, "floors": 2, "roof": "Hip", "style": "Stone", "wings": [ { "side": "Back", "offset": -1, "width": 4.5, "depth": 5 } ], "x": -12, "z": 12, "rotation": 0 },
+  { "name": "Inn", "width": 13, "depth": 8, "floors": 2, "roof": "Gable", "style": "Cottage", "wings": [ { "side": "Back", "offset": 0, "width": 5, "depth": 5 } ], "x": 8, "z": 12, "rotation": 0 },
+  { "name": "Tower flats", "width": 10, "depth": 9, "floors": 5, "roof": "Flat", "style": "Modern", "x": 28, "z": 12, "rotation": 0 },
+  { "name": "Weaver", "width": 8, "depth": 7, "floors": 2, "roof": "Gable", "style": "Stone", "pitch": 42, "x": -28, "z": -12, "rotation": 180 },
+  { "name": "Mill house", "width": 10, "depth": 7, "floors": 1, "roof": "Gable", "style": "Stone", "wings": [ { "side": "Right", "offset": 1, "width": 4, "depth": 4.5 } ], "x": -10, "z": -12, "rotation": 180 },
+  { "name": "School", "width": 12, "depth": 9, "floors": 2, "roof": "Hip", "style": "Modern", "wings": [ { "side": "Back", "offset": 0, "width": 5, "depth": 5 } ], "x": 10, "z": -13, "rotation": 180 },
+  { "name": "Shop", "width": 9, "depth": 8, "floors": 3, "roof": "Flat", "style": "Modern", "doorPosition": 0.3, "x": 28, "z": -12, "rotation": 180 }
+]

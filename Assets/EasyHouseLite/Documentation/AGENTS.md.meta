@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 51d226f0bdbd0b281fd805a67b501321
+TextScriptImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 430236
+  packageName: Easy House Lite
+  packageVersion: 1.0.0
+  assetPath: Assets/EasyHouseLite/Documentation/AGENTS.md
+  uploadId: 1050394

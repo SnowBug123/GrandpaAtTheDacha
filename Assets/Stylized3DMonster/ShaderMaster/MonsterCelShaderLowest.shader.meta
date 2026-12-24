@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e4479842909a0124ca92925e55dc9285
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 322588
+  packageName: "[FREE] Fantasy Monster 01 (Rework) \u2013 Game Ready (Rig + Animation) \u2013 PixeliusVita"
+  packageVersion: 2.0
+  assetPath: Assets/Stylized3DMonster/ShaderMaster/MonsterCelShaderLowest.shader
+  uploadId: 832882

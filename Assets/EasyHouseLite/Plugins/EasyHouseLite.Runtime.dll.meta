@@ -1,0 +1,36 @@
+fileFormatVersion: 2
+guid: 6c1e0f4b2a8d4e57b9a3d1c2e4f60a71
+PluginImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  iconMap: {}
+  executionOrder: {}
+  defineConstraints: []
+  isPreloaded: 0
+  isOverridable: 0
+  isExplicitlyReferenced: 0
+  validateReferences: 1
+  platformData:
+  - first:
+      Any: 
+    second:
+      enabled: 1
+      settings: {}
+  - first:
+      Editor: Editor
+    second:
+      enabled: 1
+      settings:
+        CPU: AnyCPU
+        DefaultValueInitialized: true
+        OS: AnyOS
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 430236
+  packageName: Easy House Lite
+  packageVersion: 1.0.0
+  assetPath: Assets/EasyHouseLite/Plugins/EasyHouseLite.Runtime.dll
+  uploadId: 1050394
